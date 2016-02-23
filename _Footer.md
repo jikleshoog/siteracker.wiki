@@ -1,1 +1,1 @@
-JikLeShoog Ltd.
+Jik le Shoog Ltd.
